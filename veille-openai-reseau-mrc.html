@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenAI, réseaux IA et MRC | SLIM tayssir</title>
+  <meta name="author" content="SLIM tayssir">
+  <meta name="description" content="Veille de SLIM tayssir sur les réseaux des clusters IA : Ethernet, RoCE et MRC. Synthèse de l’article SDxCentral et lien avec le SISR.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d111c'/%3E%3Cpath d='m12 10-6 6 6 6m8-12 6 6-6 6' fill='none' stroke='%2323d5ff' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="article-page">
+  <div class="bg-grid" aria-hidden="true"></div><div class="glow glow-1" aria-hidden="true"></div>
+  <header class="header"><a class="logo" href="index.html">&lt;/&gt;<span>SLIM tayssir</span></a><nav class="nav" aria-label="Navigation principale"><a href="veille.html">Veille</a></nav></header>
+  <main class="section article-wrap">
+    <a class="back-link" href="veille.html">Retour à ma veille</a>
+    <div class="article-kicker"><span>ARTICLE 03</span> RÉSEAUX &amp; CLUSTERS IA</div>
+    <h1>OpenAI : simplifier le réseau pour les clusters IA</h1>
+    <p class="watch-meta"><time datetime="2026-09-25">25 septembre 2026</time><span>SDxCentral · Giacomo « Jack » Lee</span></p>
+    <p class="article-deck">Un réseau « idiot » ne signifie pas sans intelligence : celle-ci se déplace vers les équipements terminaux.</p>
+    <div class="article-grid">
+      <div class="article-body">
+        <section><h2>01 — Le contexte</h2><p>L’entraînement distribué synchronise de nombreux GPU. Congestion, latence et pannes peuvent ralentir tout le travail.</p></section>
+        <section><h2>02 — Le mécanisme MRC</h2><p>MRC (Multipath Reliable Connection) étend RoCE, le RDMA sur Ethernet. Les cartes réseau répartissent les paquets sur plusieurs chemins et écartent les chemins dégradés.</p></section>
+        <section><h2>03 — Le changement architectural</h2><p>Le routage à la source, notamment SRv6, permet aux équipements terminaux de sélectionner les chemins. Les commutateurs ont moins de décisions à prendre.</p></section>
+        <section><h2>La nuance à retenir</h2><p>Il s’agit d’Ethernet et de MRC, pas d’une suppression générale de la sécurité ni d’une démonstration de la domination d’InfiniBand.</p></section>
+        <section class="reflection"><h2>Mon regard SISR</h2><p>J’y vois une application des notions de routage, de redondance et de diagnostic réseau. Je retiens qu’une architecture se choisit selon les usages : les besoins d’un cluster IA diffèrent de ceux d’un réseau d’entreprise.</p></section>
+      </div>
+      <aside class="article-sidebar card" aria-label="Source et repères">
+        <h2>Repères de lecture</h2>
+        <dl><div><dt>Source</dt><dd>SDxCentral · Analyse</dd></div><div><dt>Auteur</dt><dd>Giacomo « Jack » Lee</dd></div><div><dt>Publication</dt><dd>25 septembre 2026</dd></div><div><dt>Consultation</dt><dd>6 octobre 2026</dd></div></dl>
+        <a class="btn primary" href="https://www.sdxcentral.com/analysis/how-openai-made-the-network-dumb-for-ai/" target="_blank" rel="noopener noreferrer">Lire l’article original</a>
+        <p class="source-title" lang="en">How OpenAI made the network ‘dumb’ for AI</p>
+        <p class="source-title"><a class="watch-source" href="https://www.opencompute.org/documents/ocp-mrc-1-0-pdf" target="_blank" rel="noopener noreferrer">Source technique : spécification MRC 1.0 · Open Compute Project (PDF)</a></p>
+      </aside>
+    </div>
+    <p class="article-end">Synthèse de veille de SLIM tayssir · BTS SIO, option SISR</p>
+  </main>
+  <footer><span>© 2026 — SLIM tayssir · Portfolio BTS SIO</span><span>Ethernet · RoCE · MRC</span></footer>
+</body>
+</html>
